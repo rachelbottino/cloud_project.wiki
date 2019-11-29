@@ -66,7 +66,7 @@ Edit route.py file, inserting gateway's IP address:<br>
 <captura de tela><br>
 `python3 route.py`
 ***
-#Client Instance
+# Client Instance
 Clone Cloud Project repository:<br>
 `git clone https://github.com/rachelbottino/cloud_project.git`<br>
 `cd cloud_project`<br>
